@@ -1,0 +1,11 @@
+.wrapper {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: random(200px, 400px);
+    height: random(150px, 250px);
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+}
